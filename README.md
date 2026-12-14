@@ -32,7 +32,7 @@ Describe a trip in plain language and a team of AI agents builds a day-by-day pl
 
 ---
 
-### ⚡ [Intelligent LLM Gateway](https://github.com/BALAKA-BHUVANESWARI/-LLM-Gateway-with-Semantic-Caching-Model-Routing)
+### ⚡ [Intelligent LLM Gateway](https://github.com/BALAKA-BHUVANESWARI/LLM-Gateway-Semantic-Caching-Model-Routing)
 An OpenAI-compatible gateway in front of multiple LLM providers, with an evaluation framework that measures what caching and routing save and what they get wrong.
 
 - 💾 Semantic caching and scored model routing
