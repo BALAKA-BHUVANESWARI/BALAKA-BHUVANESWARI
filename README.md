@@ -70,3 +70,10 @@ A machine learning project that detects phishing from network data, packaged wit
 - 🔭 Building agentic RAG and multi-agent systems
 - 📚 Going deeper into LLM evaluation and reliability
 - 🤝 Open to collaborating on AI projects
+---
+
+## 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Balaka%20Bhuvaneswari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balaka-bhuvaneswari/)
+
+📍 Bangalore, India • 💼 Open to AI Engineer roles
